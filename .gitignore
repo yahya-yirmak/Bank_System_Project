@@ -1,0 +1,39 @@
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# C++ build outputs
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# CMake / Ninja / Make
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+build/
+out/
+.ninja_deps
+.ninja_log
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local binaries in this project
+main
